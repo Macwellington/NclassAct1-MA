@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers</title>
+</head>
+<body>
+
+<script>
+// header
+let heading = document.createElement("h1");
+heading.textContent = "Spring Flowers in Indiana";
+heading.style.textAlign = "center";
+heading.style.border = "4px solid yellow";
+document.body.append(heading);
+
+// paragraph
+let para = document.createElement("p");
+para.textContent = "Springtime in Indiana is full of spring flowers. Go for a walk and experience the colors and fragrances of the season.";
+document.body.append(para);
+
+// ordered list
+let flowerList = document.createElement("ol");
+
+// list items
+let item1 = document.createElement("li");
+item1.textContent = "Daffodil";
+
+let item2 = document.createElement("li");
+item2.textContent = "Crocus";
+
+let item3 = document.createElement("li");
+item3.textContent = "Iris";
+
+// append items
+flowerList.append(item1);
+flowerList.append(item2);
+flowerList.append(item3);
+
+// add list to page
+document.body.append(flowerList);
+</script>
+
+</body>
+</html>v
